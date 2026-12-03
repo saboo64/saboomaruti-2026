@@ -906,6 +906,13 @@ export const showrooms = [
     image:
       'https://images-saboomaruti-in.s3.ap-south-1.amazonaws.com/Arena/showroom+locations/webp-showrooms/webp-showroom/RKS-Motor-Maruti-Suzuki-Arena-Center-Near-Me-Kodangal.webp',
   },
+  {
+    // Maruti Suzuki Arena (Popular Vehicles & Services, Nawabpet). No photo yet, so the
+    // showrooms page shows a map placeholder instead.
+    map: 'https://www.google.com/maps/place/Maruti+Suzuki+Arena+(Popular+Vehicles+%26+Services,+Nawabpet)/@17.4266121,77.9645334,17z/data=!3m1!4b1!4m6!3m5!1s0x3bcbe3e51aac2a3f:0x1c41a468d9dff7d9!8m2!3d17.4266121!4d77.9645334!16s%2Fg%2F11_0njj2hg',
+    address: 'Nawabpet',
+    image: '',
+  },
   // {
   //   map: 'https://www.google.com/maps/place/Saboo+RKS+Maruti+Suzuki+Arena+Showroom/@17.4203741,78.4406094,14z/data=!4m6!3m5!1s0x3bcb9bdda638d193:0xc9116e0ef0b6a48b!8m2!3d17.4406719!4d78.5051666!16s%2Fg%2F11vhs808gd?entry=ttu',
   //   address: 'Sangeeth Circle',

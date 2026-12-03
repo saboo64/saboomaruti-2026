@@ -340,6 +340,7 @@ export const organizationSchema = {
     'Shamirpet',
     'Narsingi',
     'Kodangal',
+    'Nawabpet',
   ],
   brand: {
     '@type': 'Brand',

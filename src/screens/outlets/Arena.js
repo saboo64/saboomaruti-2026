@@ -4,6 +4,7 @@ import outletsBanner from '../../assets/banners/outlets-banner.webp';
 import Header from '../../components/header/Header';
 import { showrooms } from '../../constants';
 import SeoMeta from '../../components/SEo/SeoMeta';
+import { MdLocationOn } from 'react-icons/md';
 
 function Arena() {
   return (
@@ -50,15 +51,29 @@ function Arena() {
                   {item.address}
                 </div>
                 {/* <div className="mb-2">Adarsh Nagar, Hyderabad - 500063</div> */}
-                <a href={item.map} target='_blank' rel='noreferrer'>
-                  <div
-                    className='flex justify-center h-32 my-5 duration-500 bg-center lg:h-40 group-hover:saturate-200 rounded-3xl grayscale group-hover:grayscale-0'
-                    style={{
-                      backgroundImage: `url(${item.image})`,
-                      backgroundSize: 'cover',
-                      backgroundPosition: 'center',
-                    }}
-                  ></div>
+                <a
+                  href={item.map}
+                  target='_blank'
+                  rel='noreferrer'
+                  aria-label={`${item.address} showroom on Google Maps`}
+                >
+                  {item.image ? (
+                    <div
+                      className='flex justify-center h-32 my-5 duration-500 bg-center lg:h-40 group-hover:saturate-200 rounded-3xl grayscale group-hover:grayscale-0'
+                      style={{
+                        backgroundImage: `url(${item.image})`,
+                        backgroundSize: 'cover',
+                        backgroundPosition: 'center',
+                      }}
+                    ></div>
+                  ) : (
+                    <div className='flex flex-col items-center justify-center h-32 gap-1 my-5 text-blue-800 duration-500 bg-blue-50 lg:h-40 rounded-3xl group-hover:bg-white/15 group-hover:text-white'>
+                      <MdLocationOn size={36} aria-hidden />
+                      <span className='text-sm font-semibold'>
+                        View on Google Maps
+                      </span>
+                    </div>
+                  )}
                 </a>
               </div>
             ))}
