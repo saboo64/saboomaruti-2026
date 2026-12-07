@@ -567,7 +567,7 @@ export const products = [
     name: 'Dzire',
     price: '6.30 L',
     logo: 'https://images-saboomaruti-in.s3.ap-south-1.amazonaws.com/Arena/index/Dzire.jpg',
-    img: 'https://images-saboomaruti-in.s3.ap-south-1.amazonaws.com/Arena/thumnails/arena-dzire.webp',
+    img: 'https://images-saboomaruti-in.s3.ap-south-1.amazonaws.com/dzire-exterior-interior-images/front-left-side-47.avif',
     // img: "https://images-saboomaruti-in.s3.ap-south-1.amazonaws.com/Arena/thumnails/arena-dzire.webp",
     brouchure:
       'https://images-saboomaruti-in.s3.ap-south-1.amazonaws.com/Arena/brochures/Saboo_RKS_Dzire_Brochure.pdf',
@@ -709,7 +709,7 @@ export const cngProducts = [
     name: 'Dzire',
     price: '8.44 L',
     logo: 'https://images-saboomaruti-in.s3.ap-south-1.amazonaws.com/Arena/index/Dzire.jpg',
-    img: 'https://images-saboomaruti-in.s3.ap-south-1.amazonaws.com/Arena/thumnails/arena-dzire.webp',
+    img: 'https://images-saboomaruti-in.s3.ap-south-1.amazonaws.com/dzire-exterior-interior-images/front-left-side-47.avif',
 
     // img: "https://images-saboomaruti-in.s3.ap-south-1.amazonaws.com/Arena/thumnails/arena-dzire.webp",
     brouchure:

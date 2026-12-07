@@ -69,7 +69,7 @@ function DzireCNG() {
             <img
               className='object-left '
               //  src={Dzire1}
-              src='https://images-saboomaruti-in.s3.ap-south-1.amazonaws.com/Arena/thumnails/arena-dzire.webp'
+              src='https://images-saboomaruti-in.s3.ap-south-1.amazonaws.com/dzire-exterior-interior-images/front-left-side-47.avif'
               alt='vehicle_banner'
             />{' '}
           </div>
