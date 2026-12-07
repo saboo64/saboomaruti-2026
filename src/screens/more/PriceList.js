@@ -1,6 +1,7 @@
 import React from 'react';
 import pvslLogo from '../../assets/pvsl_logo.png';
 import { useState } from 'react';
+import SeoMeta from '../../components/SEo/SeoMeta';
 // import { Link } from 'react-router-dom';
 // import { Select, Option } from '@material-tailwind/react';
 
@@ -18,6 +19,13 @@ const PriceList = () => {
 
   return (
     <div className='header'>
+      <SeoMeta
+        title={"Maruti Suzuki Car Price List in Hyderabad | Popular RKS"}
+        description={"See the price list for Maruti Suzuki Arena and Nexa cars by variant at Popular RKS in Hyderabad. Contact us for the latest on-road prices."}
+        keywords={"Maruti Suzuki price list Hyderabad, Maruti Arena car prices, Nexa car prices Hyderabad"}
+        canonicalUrl={"https://www.saboomaruti.in/pricelist"}
+        ogImage={"/img/og-tags/default.webp"}
+      />
       <nav className='py-2 bg-blue-800 md:py-4'>
         <div className='container px-2 mx-auto md:flex md:items-center'>
           <div className='flex items-center justify-between'>

@@ -9,9 +9,9 @@ function TermsAndConditions() {
       <SeoMeta
         title="Terms & Conditions of Maruti Cars | Popular Maruti"
         description="Please read all terms and conditions of Maruti Suzuki Cars, Insurance, Warranty, Offers & discounts finance services. For more information reach us 98488 98488."
-        canonicalUrl="https://www.saboomaruti.in/terms-and-conditions"
+        canonicalUrl="https://www.saboomaruti.in/maruti-car-terms-and-conditions"
         ogImage="https://images-saboomaruti-in.s3.ap-south-1.amazonaws.com/Arena/about/Maruti+Suzuki+Arena+Saboo+RKS+Maruti+OG+Tag+Image.webp"
-        twitterUrl="https://www.saboomaruti.in/terms-and-conditions"
+        twitterUrl="https://www.saboomaruti.in/maruti-car-terms-and-conditions"
       />
 
       <Header />

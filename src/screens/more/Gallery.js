@@ -83,13 +83,12 @@ function Gallery() {
     <>
       <Header />
   <SeoMeta
-  title="Maruti Suzuki Showroom Images in Hyderabad | Maruti Suzuki Workshop Images"
-  description="Saboo Arena authorized Maruti Suzuki Arena Dealer in Secunderabad & Hyderabad. View latest Showroom, Maruti new car & Workshop images of Saboo Maruti."
-  keywords="Maruti Suzuki Nexa Showrrom"
-  canonicalUrl="https://www.saboonexa.in/gallery"
-  ogImage="https://images-saboomaruti-in.s3.ap-south-1.amazonaws.com/saboonexa/og-tags/gallery.jpg"
-  twitterUrl="https://www.saboonexa.in/gallery"
-/>
+    title={"Showroom & Workshop Photos | Popular RKS Maruti Suzuki"}
+    description={"See photos of Popular RKS Maruti Suzuki showrooms, workshops, and cars in Hyderabad and Secunderabad."}
+    keywords={"Popular RKS showroom photos, Maruti Suzuki workshop photos, Maruti Suzuki Arena Hyderabad"}
+    canonicalUrl={"https://www.saboomaruti.in/gallery"}
+    ogImage={"/img/og-tags/default.webp"}
+  />
 
       <img
         src='https://images-saboomaruti-in.s3.ap-south-1.amazonaws.com/saboonexa/Banner/banners/Saboo-Maruti-Suzuki-Nexa-Gallery-Banner.png'

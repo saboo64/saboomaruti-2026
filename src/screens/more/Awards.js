@@ -216,13 +216,12 @@ function Awards() {
   return (
     <>
      <SeoMeta
-  title="Awards & Achievements | Maruti Suzuki Car Dealers in Hyderabad"
-  description="Popular RKS. has won the 'Platinum Dealership Award' for 6 times. And 'Royal Platinum Band Award' for the 1st time from Maruti Suzuki based on the performance parameters for the year of 2018-19."
-  keywords="Maruti Suzuki Awards"
-  canonicalUrl="https://www.saboomaruti.in/"
-  ogImage="/img/og-tags/default.webp"
-  twitterUrl="https://x.com/saboorksmaruti"
-/>
+       title={"Awards & Achievements | Popular RKS Maruti Suzuki"}
+       description={"Popular RKS has won Maruti Suzuki's Platinum Dealership Award 6 times, and the Royal Platinum Band Award for 2018-19."}
+       keywords={"Popular RKS awards, Maruti Suzuki Platinum Dealership Award, Maruti Suzuki dealer awards Hyderabad"}
+       canonicalUrl={"https://www.saboomaruti.in/awards"}
+       ogImage={"/img/og-tags/default.webp"}
+     />
 
       <Header />
       <div className='bg-gray-100'>

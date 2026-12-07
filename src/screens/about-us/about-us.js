@@ -2,8 +2,16 @@
 import React from "react";
 import Header from "../../components/header/Header";
 import ceoBg from "../../assets/ceo-bg.jpg";
+import SeoMeta from "../../components/SEo/SeoMeta";
 const AboutSection = () => {
   return (<><Header />
+  <SeoMeta
+    title={"About Popular RKS | Maruti Suzuki Dealer in Hyderabad"}
+    description={"Learn about Popular RKS, an authorised Maruti Suzuki Arena dealer in Hyderabad and Secunderabad, with showrooms, workshops, and a driving school."}
+    keywords={"Popular RKS, Maruti Suzuki dealer Hyderabad, Maruti Suzuki Arena dealer, Maruti Suzuki showroom Secunderabad"}
+    canonicalUrl={"https://www.saboomaruti.in/about-maruti-suzuki-dealers"}
+    ogImage={"/img/og-tags/default.webp"}
+  />
     {/* <img
       src='../../assets/banners/Saboo-RKS-Maruti-Suzuki-Now_6-Airbags.webp'
       alt='About Saboo Maruti'

@@ -9,11 +9,11 @@ function DrivingSchoolOutlet() {
   return (
     <>
       <SeoMeta
-        title='Maruti Driving School Locations in Hyderabad | Fees & Offers on Maruti Driving School'
-        description='Maruti Driving School Locations in Hyderabad. Vist our site to know your nearest Maruti Driving School Locationor  Call now 9848898488.'
-        keywords='maruti driving school, maruti authorized driving school, maruti driving school near me'
-        canonicalUrl='https://www.saboomaruti.in/maruti-driving-school-locations'
-        ogImage='/img/og-tags/default.webp'
+        title={"Maruti Driving School Locations Hyderabad | Popular RKS"}
+        description={"Find your nearest Maruti driving school in Hyderabad with Popular RKS. Check locations and call 98488 98488 for fees and offers."}
+        keywords={"Maruti driving school Hyderabad, Maruti driving school near me, Maruti driving school fees"}
+        canonicalUrl={"https://www.saboomaruti.in/maruti-driving-school-locations"}
+        ogImage={"/img/og-tags/default.webp"}
       />
 
       <Header />

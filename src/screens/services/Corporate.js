@@ -148,13 +148,12 @@ function Corporate() {
     <>
       <Header />
      <SeoMeta
-  title="Maruti Suzuki Cars Bulk Buy | Corporate Offers | Saboo Maruti"
-  description="Best discounts and offers on Maruti Suzuki cars bulk booking. Saboo Maruti offers best deals on Corporate car booking & bulk purchases. Call now 98488 98488."
-  keywords="Maruti Suzuki Cars Bulk Buy, Corporate Offers, Saboo Maruti"
-  canonicalUrl="https://www.saboomaruti.in/"
-  ogImage="/img/og-tags/default.webp"
-  twitterUrl="https://x.com/saboorksmaruti"
-/>
+       title={"Corporate & Bulk Car Offers | Popular RKS Maruti Suzuki"}
+       description={"Buying Maruti Suzuki cars for your business? Ask Popular RKS about corporate offers and bulk booking in Hyderabad. Call 98488 98488."}
+       keywords={"Maruti Suzuki corporate offers, Maruti bulk car booking, corporate car purchase Hyderabad"}
+       canonicalUrl={"https://www.saboomaruti.in/corporate"}
+       ogImage={"/img/og-tags/default.webp"}
+     />
 
       <img
         src={corporateBanner}

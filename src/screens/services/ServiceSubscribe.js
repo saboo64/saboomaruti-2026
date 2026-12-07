@@ -3,11 +3,19 @@ import Header from "../../components/header/Header";
 import { toast } from "react-toastify";
 import { CgSpinner } from "react-icons/cg";
 import axios from "axios";
+import SeoMeta from "../../components/SEo/SeoMeta";
 
 function ServiceSubscribe() {
   return (
     <>
       <Header />
+      <SeoMeta
+        title={"Maruti Suzuki Subscribe in Hyderabad | Popular RKS"}
+        description={"Learn about Maruti Suzuki Subscribe, the car subscription option for driving a new car without buying it, at Popular RKS in Hyderabad."}
+        keywords={"Maruti Suzuki Subscribe Hyderabad, car subscription Hyderabad, Maruti car subscription"}
+        canonicalUrl={"https://www.saboomaruti.in/subscribe"}
+        ogImage={"/img/og-tags/default.webp"}
+      />
       <img
         src="https://images-saboomaruti-in.s3.ap-south-1.amazonaws.com/Arena/banners/Saboo-Maruti-Suzuki-Subscribe-Banner+copy.webp"
         className="w-full max-w-full lg:mt-16"

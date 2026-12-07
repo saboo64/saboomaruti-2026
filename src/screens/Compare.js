@@ -14,6 +14,7 @@ import { BiRupee } from 'react-icons/bi';
 import Header from '../components/header/Header';
 import { addToCompare } from '../redux/compareSlice';
 import { useSelector } from 'react-redux';
+import SeoMeta from '../components/SEo/SeoMeta';
 
 function Compare() {
   const dispatch = useDispatch();
@@ -26,6 +27,13 @@ function Compare() {
   return (
     <>
       <Header />
+      <SeoMeta
+        title={"Compare Maruti Suzuki Cars | Popular RKS Hyderabad"}
+        description={"Compare Maruti Suzuki cars side by side, then book a test drive at Popular RKS in Hyderabad."}
+        keywords={"compare Maruti Suzuki cars, Maruti car comparison, Maruti Suzuki cars Hyderabad"}
+        canonicalUrl={"https://www.saboomaruti.in/compare-cars"}
+        ogImage={"/img/og-tags/default.webp"}
+      />
       <div
         className='container px-4 mx-auto my-15 md:px-3 mt-28 drop-shadow-xl'
         id='compare'

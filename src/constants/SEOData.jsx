@@ -28,7 +28,7 @@ export const SEOPages = {
       'Buy genuine Maruti Suzuki accessories and spare parts in Hyderabad at Popular RKS. Get original parts with warranty at the best prices.',
     keywords:
       'Maruti accessories Hyderabad, Maruti spare parts Hyderabad, genuine Maruti accessories, Maruti Suzuki accessories price, Popular RKS accessories',
-    canonicalUrl: 'https://www.saboomaruti.in/maruti-accessories',
+    canonicalUrl: 'https://www.saboomaruti.in/maruti-genuine-accessories',
     ogImage: '/img/og-tags/default.webp',
   },
 

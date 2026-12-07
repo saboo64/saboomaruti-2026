@@ -18,11 +18,11 @@ function TourH3Wagonr() {
   return (
     <>
       <SeoMeta
-        title='Maruti WagonR Tour H3 Commercial Sankranti Offers 2026 – Best Price at Popular RKS Hyderabad'
-        description='Celebrate Sankranti 2026 with exclusive festive offers on the Maruti WagonR Tour H3 Commercial at Popular RKS, Hyderabad. Get the best on-road price, popular RKS Sankranti discounts, low EMI options & quick delivery. Limited-time festive deals – Book now!'
-        keywords='Maruti WagonR Tour H3 Sankranti offers 2026, WagonR Tour H3 commercial Sankranti discounts, Popular RKS  WagonR Tour H3 offers, Popular RKS Sankranti deals WagonR Tour H3, Buy WagonR Tour H3 Commercial Hyderabad, WagonR Tour H3 best price Sankranti 2026, Maruti WagonR Tour H3 commercial vehicle Popular RKS'
-        canonicalUrl='https://www.saboomaruti.in/maruti-wagnor-tour-h3-on-road-price-in-hyderabad'
-        ogImage='/img/og-tags/default.webp'
+        title={"WagonR Tour H3 On-Road Price in Hyderabad | Popular RKS"}
+        description={"Check the Maruti Suzuki WagonR Tour H3 on-road price in Hyderabad at Popular RKS. Built for commercial use, with low EMI options. Register your interest today."}
+        keywords={"WagonR Tour H3 price Hyderabad, WagonR Tour H3 on-road price, Maruti commercial hatchback, Popular RKS WagonR Tour H3"}
+        canonicalUrl={"https://www.saboomaruti.in/maruti-wagnor-tour-h3-on-road-price-in-hyderabad"}
+        ogImage={"/img/og-tags/default.webp"}
       />
 
       <Header />

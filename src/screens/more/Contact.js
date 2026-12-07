@@ -219,12 +219,11 @@ function Contact() {
   return (
     <>
       <SeoMeta
-        title='Popular Maruti | Contact us for any Maruti Car Sales, Feedback & Complaints'
-        description='Contact your nearest Popular Maruti showroom for any Maruti Suzuki vehicle enquiry. For queries about any of the Maruti cars, feedback or complaints call now 9848898488.'
-        keywords='car showrooms, saboo contact us, Popular true value'
-        canonicalUrl='https://www.saboomaruti.in/contact-maruti-suzuki-showroom'
-        ogImage='/img/og-tags/default.webp'
-        twitterUrl='https://x.com/saboorksmaruti'
+        title={"Contact Popular RKS | Maruti Suzuki Hyderabad"}
+        description={"Contact Popular RKS for Maruti Suzuki car sales, service, feedback, or complaints. Call 98488 98488 or find your nearest showroom in Hyderabad."}
+        keywords={"contact Popular RKS, Maruti Suzuki showroom contact Hyderabad, Maruti car sales enquiry, Maruti service complaints"}
+        canonicalUrl={"https://www.saboomaruti.in/contact-maruti-suzuki-showroom"}
+        ogImage={"/img/og-tags/default.webp"}
       />
 
       <Header />

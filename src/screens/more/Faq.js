@@ -25,12 +25,11 @@ function Faq() {
       <Header />
 
       <SeoMeta
-        title="Maruti Suzuki FAQ's | Popular RKS  Maruti"
-        description='Check out the frequently asked questions for Maruti Suzuki Arena cars. Get on road price, Book a test drive, Offers on Maruti cars, Maruti car servicing, Maruti insurance, Maruti finance. Call us 98488 98488.'
-        keywords='Maruti FAQ'
-        canonicalUrl='https://www.saboomaruti.in/faq'
-        ogImage='/img/og-tags/default.webp'
-        twitterUrl='https://www.saboomaruti.in/faq'
+        title={"Maruti Suzuki FAQs | Popular RKS Hyderabad"}
+        description={"Answers to common questions about Maruti Suzuki on-road prices, test drives, offers, servicing, insurance, and finance. Call 98488 98488."}
+        keywords={"Maruti Suzuki FAQ, Maruti on-road price questions, Maruti car service FAQ, Maruti finance and insurance"}
+        canonicalUrl={"https://www.saboomaruti.in/faq"}
+        ogImage={"/img/og-tags/default.webp"}
       />
       <StructuredData data={faqSchema} />
 

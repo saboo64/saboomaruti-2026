@@ -7,12 +7,12 @@ function PrivacyPolicy() {
   return (
     <>
  <SeoMeta
-  title="Privacy Policy of Maruti Cars | Popular Maruti"
-  description="Please read all terms and conditions of Maruti Suzuki Cars, Insurance, Warranty, Offers & discounts finance services. For more information reach us 98488 98488."
-  canonicalUrl="https://saboomaruti.in/maruti-new-brezza-on-road-price-in-hyderabad"
-  ogImage="https://images-saboomaruti-in.s3.ap-south-1.amazonaws.com/Arena/about/Maruti+Suzuki+Arena+Saboo+RKS+Maruti+OG+Tag+Image.webp"
-  twitterUrl="https://www.saboomaruti.in/maruti-swift-car-on-road-price-in-hyderabad"
-/>
+   title={"Privacy Policy | Popular RKS Maruti Suzuki"}
+   description={"Read the Popular RKS privacy policy to see how personal information shared on this website is handled."}
+   keywords={"Popular RKS privacy policy"}
+   canonicalUrl={"https://www.saboomaruti.in/maruti-car-privacy-policy"}
+   ogImage={"https://images-saboomaruti-in.s3.ap-south-1.amazonaws.com/Arena/about/Maruti+Suzuki+Arena+Saboo+RKS+Maruti+OG+Tag+Image.webp"}
+ />
 
       <Header />
       <img

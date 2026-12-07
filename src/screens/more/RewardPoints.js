@@ -49,12 +49,12 @@ const RewardPoints = () => {
   return (
     <>
   <SeoMeta
-  title="Maruti Suzuki Rewards | Loyalty Reward Program by Popular RKS"
-  description="Earn and redeem points for exciting prizes from Popular RKS. A Digitised Experience. Super convenient meets super streamlined. Attend Exclusive Events with Maruti Suzuki Rewards."
-  canonicalUrl="https://www.saboomaruti.in/maruti-alto-800-on-road-price-in-hyderabad"
-  ogImage="/img/og-tags/default.webp"
-  twitterUrl="https://www.saboomaruti.in/maruti-alto-800-on-road-price-in-hyderabad"
-/>
+    title={"Maruti Suzuki Rewards Program | Popular RKS"}
+    description={"Earn and redeem Maruti Suzuki Rewards points with Popular RKS for exciting prizes and access to exclusive events."}
+    keywords={"Maruti Suzuki Rewards, Maruti loyalty program, Popular RKS rewards"}
+    canonicalUrl={"https://www.saboomaruti.in/marutirewards"}
+    ogImage={"/img/og-tags/default.webp"}
+  />
 
       <Header />
       <RewardSlider />

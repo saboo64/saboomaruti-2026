@@ -3,11 +3,19 @@ import { Link } from 'react-router-dom';
 import Header from '../../components/header/Header';
 import { products } from '../../constants';
 import { BiRupee } from 'react-icons/bi';
+import SeoMeta from '../../components/SEo/SeoMeta';
 
 function ArenaCars() {
   return (
     <>
       <Header />
+      <SeoMeta
+        title={"New Maruti Suzuki Cars in Hyderabad | Popular RKS"}
+        description={"Explore new Maruti Suzuki Arena cars in Hyderabad, including Victoris, Swift, Dzire, Brezza, and Ertiga. Book a test drive at Popular RKS."}
+        keywords={"new Maruti Suzuki cars Hyderabad, Maruti Suzuki Arena cars, Maruti car prices Hyderabad"}
+        canonicalUrl={"https://www.saboomaruti.in/maruti-suzuki-new-cars"}
+        ogImage={"/img/og-tags/default.webp"}
+      />
       <img
         src='https://images-saboomaruti-in.s3.ap-south-1.amazonaws.com/Arena/about/1920x400-Backdrop.webp'
         className='w-full lg:mt-20'
