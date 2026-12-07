@@ -1,10 +1,8 @@
-import bannerMonsoonDesktop from '../assets/banners/Website_Maruti_Suzuki_Arena_Festival_Offers_Dussehra_Dasara_Offers__Popular_RKS_Vehicles_Services.webp';
 import bannerVictoris from '../assets/banners/Saboo RKS Maruti Suzuki Victoris Web Banner.webp';
 import bannerBrezzaDesktop from '../assets/banners/Saboo-RKS-Maruti-Suzuki-Brezza-Now-6-Airbags.webp';
 import bannerSwiftDesktop from '../assets/banners/Arena new Swift banner.webp';
 import bannerSUVMaker from '../assets/banners/new/Website_Maruti_Suzuki_No1_SUV_Maker_Saboo_RKS_Motor_October_Offers.webp';
 import bannerAltoK10Desktop from '../assets/banners/Saboo-RKS-Maruti-Suzuki-Alto-k10-Now-6-Airbags.webp';
- import bannerMonsoonMobile from '../assets/banners/WM_Maruti_Suzuki_Arena_Festival_Offers_Dussehra_Dasara_Offers__Popular_RKS_Vehicles_Services.webp';
 import bannerDzireMobile from '../assets/banners/vehicles/banners-2024/Website_Mobile_Maruti_Suzuki_Arena_New_Dazzling_Dzire_with_Five_Star_Rating_Car_Offers_Saboo_RKS_Motor.webp';
 import bannerBrezzaMobile from '../assets/banners/Website_Mobile_Maruti_Suzuki_Arena_Brezza_Urbano_Edition_Offers_Saboo_RKS_Motor_Hyderabad_Favoruite_Maruti_Suzuki_Dealer.webp';
 import bannerSwiftMobile from '../assets/banners/Arena new Swift banner_mobile.webp';
@@ -167,11 +165,19 @@ export const carsData = {
   },
 };
 
+// December 2026 "Deal of the Year" banners, hosted on ImageKit.
+const DECEMBER_DESKTOP_BANNER =
+  'https://ik.imagekit.io/hsukyjske/popular_rks/offers/banners/Maruti-Suzuki-Arena-Deal-of-the-Year-December-2026-Offers-Desktop.webp?tr=f-auto,q-85';
+const DECEMBER_MOBILE_BANNER =
+  'https://ik.imagekit.io/hsukyjske/popular_rks/offers/banners/Maruti-Suzuki-Arena-Deal-of-the-Year-December-2026-Offers-Mobile.webp?tr=f-auto,q-90';
+const DECEMBER_BANNER_ALT =
+  'Maruti Suzuki Arena Deal of the Year: December 2026 offers, save up to ₹2,50,000';
+
 export const sliders = [
   {
-    img: bannerMonsoonDesktop,
-    alt: "Website Maruti Suzuki Dzire Festive November Yearend Offers Saboo RKS Motor, Website_Maruti_Suzuki_Arena_New_Dazzling_Dzire_with_Five_Star_Rating_Car_Offers_Saboo_RKS_Motor",
-    link: "/maruti-suzuki-car-offers-page",
+    img: DECEMBER_DESKTOP_BANNER,
+    alt: DECEMBER_BANNER_ALT,
+    link: '/maruti-suzuki-car-offers-page',
   },
 
   {
@@ -281,8 +287,8 @@ export const sliders = [
 
 export const mobileSliders = [
   {
-    img: bannerMonsoonMobile,
-    alt: 'Maruti_Suzuki_Arena_Valentines_Day_2026_Febrauary_offers',
+    img: DECEMBER_MOBILE_BANNER,
+    alt: DECEMBER_BANNER_ALT,
     link: '/maruti-suzuki-car-offers-page',
   },
 
@@ -371,8 +377,8 @@ export const mobileSliders = [
 export const offersSliders = [
 
   {
-    img: bannerMonsoonDesktop,
-    alt: "Website Maruti Suzuki Dzire Festive November Yearend Offers Saboo RKS Motor, Website_Maruti_Suzuki_Arena_New_Dazzling_Dzire_with_Five_Star_Rating_Car_Offers_Saboo_RKS_Motor",
+    img: DECEMBER_DESKTOP_BANNER,
+    alt: DECEMBER_BANNER_ALT,
     link: "/maruti-suzuki-car-offers-page",
   },
   //{
@@ -423,8 +429,8 @@ export const offersSliders = [
 
 export const mobileOffersSliders = [
   {
-    img: bannerMonsoonMobile,
-    alt: 'Maruti_Suzuki_Arena_Valentines_Day_2026_Febrauary_offers',
+    img: DECEMBER_MOBILE_BANNER,
+    alt: DECEMBER_BANNER_ALT,
     link: '/maruti-suzuki-car-offers-page',
   },
   // {
