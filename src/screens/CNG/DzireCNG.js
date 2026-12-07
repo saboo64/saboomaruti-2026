@@ -69,7 +69,7 @@ function DzireCNG() {
             <img
               className='object-left '
               //  src={Dzire1}
-              src='https://images-saboomaruti-in.s3.ap-south-1.amazonaws.com/dzire-exterior-interior-images/front-left-side-47.avif'
+              src='https://ik.imagekit.io/hsukyjske/popular_rks/cars/dzire/Maruti-Suzuki-Dzire-Gallant-Red-Thumbnail.png?tr=f-auto'
               alt='vehicle_banner'
             />{' '}
           </div>

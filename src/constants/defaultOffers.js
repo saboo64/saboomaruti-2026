@@ -61,7 +61,7 @@ export const defaultOffers = [
     carName: 'Dzire',
     amount: '87,700',
     image:
-      'https://images-saboomaruti-in.s3.ap-south-1.amazonaws.com/dzire-exterior-interior-images/front-left-side-47.avif',
+      'https://ik.imagekit.io/hsukyjske/popular_rks/cars/dzire/Maruti-Suzuki-Dzire-Gallant-Red-Thumbnail.png?tr=f-auto',
     link: '/maruti-swift-dzire-on-road-price-in-hyderabad',
   },
 ];
