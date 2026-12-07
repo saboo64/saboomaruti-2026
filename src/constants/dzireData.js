@@ -89,35 +89,43 @@ const dzireSliders = [
   },
 ];
 
+// Ids match the colour dots on the Dzire page. Images are hosted on ImageKit.
 const dzireColors = [
   {
     id: 1,
-    img: "https://www.marutisuzuki.com/images/dzire_brand/images/threesixty/red.webp",
+    name: "Pearl Arctic White",
+    img: "https://ik.imagekit.io/hsukyjske/popular_rks/cars/dzire/colors/Maruti-Suzuki-Dzire-Pearl-Arctic-White.png?tr=f-auto",
   },
   {
     id: 2,
-    img: "https://www.marutisuzuki.com/images/dzire_brand/images/threesixty/red/SplendidSilver.webp",
+    name: "Splendid Silver",
+    img: "https://ik.imagekit.io/hsukyjske/popular_rks/cars/dzire/colors/Maruti-Suzuki-Dzire-Splendid-Silver.png?tr=f-auto",
   },
   {
     id: 3,
-    img: "https://www.marutisuzuki.com/images/dzire_brand/images/threesixty/red/MagmaGrey.webp",
+    name: "Magma Grey",
+    img: "https://ik.imagekit.io/hsukyjske/popular_rks/cars/dzire/colors/Maruti-Suzuki-Dzire-Magma-Grey.png?tr=f-auto",
   },
   {
     id: 4,
-    img: "https://www.marutisuzuki.com/images/dzire_brand/images/threesixty/red/BluishBlack.webp",
+    name: "Bluish Black",
+    img: "https://ik.imagekit.io/hsukyjske/popular_rks/cars/dzire/colors/Maruti-Suzuki-Dzire-Bluish-Black.png?tr=f-auto",
   },
   {
     id: 5,
-    img: "https://www.marutisuzuki.com/images/dzire_brand/images/threesixty/red/NutmegBrown.webp",
+    name: "Nutmeg Brown",
+    img: "https://ik.imagekit.io/hsukyjske/popular_rks/cars/dzire/colors/Maruti-Suzuki-Dzire-Nutmeg-Brown.png?tr=f-auto",
   },
   {
     id: 6,
-    img: "https://www.marutisuzuki.com/images/dzire_brand/images/threesixty/red/AlluringBlue.webp",
+    name: "Alluring Blue",
+    img: "https://ik.imagekit.io/hsukyjske/popular_rks/cars/dzire/colors/Maruti-Suzuki-Dzire-Alluring-Blue.png?tr=f-auto",
   },
-  // {
-  //   id: 7,
-  //   img: "https://www.marutisuzuki.com/images/dzire_brand/images/threesixty/blue/suzuki_swift_ext_360_oragne_v-1_6.webp",
-  // },
+  {
+    id: 7,
+    name: "Gallant Red",
+    img: "https://ik.imagekit.io/hsukyjske/popular_rks/cars/dzire/colors/Maruti-Suzuki-Dzire-Gallant-Red.png?tr=f-auto",
+  },
 ];
 
 const dzireVariants = [

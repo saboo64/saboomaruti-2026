@@ -130,12 +130,15 @@ const Colors = () => {
   const [current, setCurrent] = useState(1);
   return (
     <div className='container flex flex-col items-center py-8 mx-auto mt-16 bg-gray-100 rounded-3xl'>
+      {/* Plain images: a lazy image that starts hidden never loads until the visitor
+          scrolls, so a newly picked colour could stay blank. */}
       {dzireColors.map((item) => (
-        <LazyImage
+        <img
           key={item.id}
           src={item.img}
           className={item.id === current ? 'mx-auto sm:h-80' : 'hidden'}
-          alt={item.id}
+          alt={`Maruti Suzuki Dzire in ${item.name}`}
+          title={item.name}
         />
       ))}
       <div className='flex items-center justify-center space-x-3 space-y-1 sm:space-y-0'>
@@ -187,14 +190,14 @@ const Colors = () => {
           }
           onClick={() => setCurrent(6)}
         ></p>
-        {/* <p
+        <p
           className={
             current === 7
-              ? "h-5 rounded-full w-5 bg-[#7d4242] animate-bounce"
-              : "h-5 rounded-full w-5 bg-[#0f0f0f]"
+              ? 'h-5 rounded-full w-5 bg-[#7d4242] animate-bounce'
+              : 'h-5 rounded-full w-5 bg-[#7d4242]'
           }
-          onClick={(e) => setCurrent(7)}
-        ></p> */}
+          onClick={() => setCurrent(7)}
+        ></p>
       </div>
     </div>
   );
